@@ -47,12 +47,6 @@ Welcome to my GitHub corner! I'm a passionate **coder**, **innovator**, and **te
     <img src="https://gh-readme-profile.vercel.app/api?username=manmit-s&theme=iceberg&hide_border=false&bg_color=000000&fg_color=ffffff&stroke_color=ffffff&icon_color=ffffff&title_color=ffffff&border_width=1&border_color=ffffff&border_radius=25&revert=true&photo_quality=100" alt="GitHub Profile" />
   </a>
 </p>
-
-<!-- <p align="left">
-  <a href="https://github.com/manmit-s">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manmit-s&layout=compact&theme=tokyonight" height="180em" alt="Top Languages" />
-  </a>
-</p> -->
   <a href="https://github.com/manmit-s">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=manmit-s&theme=iceberg&background=000000&border=ffffff&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=false&border_radius=25" height="180em" alt="manmit-s's GitHub Streak" />
   </a>
