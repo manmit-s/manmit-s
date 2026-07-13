@@ -60,3 +60,10 @@ Welcome to my GitHub corner! I'm a passionate **coder**, **innovator**, and **te
 
 > "Code is my canvas, and I'm painting the future one line at a time."\
 > Let's build something epic together! 🚀
+
+<p align="center">
+  <a href="https://github.com/devyaniigaikwad">
+    <img src="https://img.shields.io/github/followers/manmit-s?label=Followers&style=for-the-badge&logo=github"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=manmit-s&label=Profile+Views&style=for-the-badge&color=blueviolet"/>
+</p>
