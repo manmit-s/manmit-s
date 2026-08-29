@@ -52,17 +52,35 @@ Welcome to my GitHub corner! I'm a passionate **coder**, **innovator**, and **te
   </a>
 </p>
 
-📫 Let's Connect!
------------------
+## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://in.linkedin.com/in/manmit-samal-4b669132a)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&style=for-the-badge)](https://www.instagram.com/_manmit_s_/)
+<p align="left">
+  <a href="https://manmitsamal.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/manmit-samal-4b669132a/">
+    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="mailto:work.manmit.samal@zohomail.in">
+    <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/_manmit_s_/">
+    <img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
+  </a>
+</p>
+
+<p>
+  <sub>Open to collaboration, interesting projects, and conversations around AI, ML & software engineering.</sub>
+</p>
 
 > "Code is my canvas, and I'm painting the future one line at a time."\
 > Let's build something epic together! 🚀
 
 <p align="center">
-  <a href="https://github.com/devyaniigaikwad">
+  <a href="https://github.com/manmit-s">
     <img src="https://img.shields.io/github/followers/manmit-s?label=Followers&style=for-the-badge&logo=github"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=manmit-s&label=Profile+Views&style=for-the-badge&color=blueviolet"/>
